@@ -6,7 +6,7 @@
         "size": 63177
       }
     },
-    "timestamp": 1795830296000
+    "timestamp": 1796490327000
   },
   "packages": {
     "io.github.hexrelic.scorch": {
@@ -139,10 +139,88 @@
     },
     "io.github.hexrelic.witnessclip": {
       "metadata": {
-        "lastUpdated": 1795830296000,
+        "lastUpdated": 1796490327000,
         "webSite": "https://hexrelic.github.io/witnessclip/"
       },
       "versions": {
+        "018a6ac35708c773641c53df01b6348d2f76dd7765ee5507b24b82a8bec5b35c": {
+          "added": 1796490327000,
+          "file": {
+            "name": "/WitnessClip-0.1.2.apk",
+            "sha256": "018a6ac35708c773641c53df01b6348d2f76dd7765ee5507b24b82a8bec5b35c",
+            "size": 31051509
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.2",
+            "versionCode": 3,
+            "usesSdk": {
+              "minSdkVersion": 28,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "5888f7dd3fdd8fedb70c0b6bfb7a2e8d7b000d431c0732e687587afa91147eed"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MICROPHONE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "android.permission.BLUETOOTH",
+                "maxSdkVersion": 30
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "io.github.hexrelic.witnessclip.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "dc2ce26b00a7a089fb65e86298d78eb00d6c24db254412b06d2d80388541252e": {
           "added": 1795830296000,
           "file": {
